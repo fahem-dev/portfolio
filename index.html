@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muhammad Faheem Akbar | Computer Science & Telecom Professional</title>
+  <meta name="description" content="Professional and academic portfolio of Muhammad Faheem Akbar, BS Computer Science graduate and SMS Routing & Sales Manager.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!--
+  HOW TO EDIT
+  1. Anything highlighted yellow (class="todo") is a placeholder. Replace the text, then delete class="todo".
+  2. Colours, fonts and spacing live at the top of css/styles.css.
+-->
+
+<header class="nav" id="top">
+  <div class="wrap nav__inner">
+    <a href="#top" class="nav__brand">Muhammad Faheem Akbar</a>
+    <button class="nav__toggle" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    <nav id="menu" class="nav__links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#project">Project</a>
+      <a href="#experience">Experience</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ABOUT -->
+  <section class="hero" id="about">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="label">01 · About me</p>
+        <h1>Muhammad Faheem Akbar</h1>
+        <p class="lead">BS Computer Science · Computer Networks &amp; Distributed Systems</p>
+        <p>I graduated in Computer Science in 2024 and work as an SMS Routing &amp; Sales Manager at Wingz Media Teleflag, managing A2P SMS routing, NOC operations and vendor relationships across international messaging. My final-year project applied machine learning to heart disease classification.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#contact">Get in touch</a>
+          <!-- CV lives at assets/cv.pdf; replace the file to update it -->
+          <a class="btn" href="assets/cv.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <figure class="photo" aria-label="Professional portrait of Muhammad Faheem Akbar">
+        <img src="assets/photo.png" alt="Muhammad Faheem Akbar" width="480" height="600">
+      </figure>
+    </div>
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>Degree</dt><dd>BS Computer Science</dd></div>
+        <div><dt>University</dt><dd>MNS University of Engineering and Technology, Multan</dd></div>
+        <div><dt>Graduated</dt><dd>2024</dd></div>
+        <div><dt>CGPA</dt><dd>3.271 / 4.00</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="wrap">
+      <p class="label">02 · Education</p>
+      <h2>Education</h2>
+      <div class="split reveal">
+        <article class="card">
+          <p class="meta">2020 – 2024</p>
+          <h3>BS Computer Science</h3>
+          <p>Muhammad Nawaz Sharif University of Engineering and Technology, Multan, Pakistan</p>
+          <p><strong>CGPA:</strong> 3.271 / 4.00</p>
+          <p><strong>Final-year project:</strong> AI-based heart disease classification (see Academic project).</p>
+        </article>
+        <aside class="card card--tint">
+          <p class="meta">Language proficiency</p>
+          <h3>IELTS 6.0</h3>
+          <p>Languages: English, Urdu</p>
+        </aside>
+      </div>
+      <article class="card reveal" style="margin-top:24px">
+        <p class="meta">2018 – 2020</p>
+        <h3>FSc (Pre-Engineering)</h3>
+        <p>Superior Group of Colleges, Toba Tek Singh, Pakistan</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="wrap">
+      <p class="label">03 · Technical skills</p>
+      <h2>Technical skills</h2>
+      <div class="grid grid--4 reveal">
+        <div class="card"><h3>Telecom &amp; routing</h3><ul class="chips"><li>SMS routing &amp; route optimization</li><li>NOC &amp; traffic monitoring</li><li>A2P SMS &amp; international messaging</li><li>SMPP</li><li>CDR/MDR analysis</li><li>Route quality management</li><li>Number &amp; sender management</li></ul></div>
+        <div class="card"><h3>Commercial</h3><ul class="chips"><li>Vendor &amp; carrier management</li><li>Rate negotiation</li><li>Vendor onboarding &amp; access management</li><li>Business development &amp; sales</li></ul></div>
+        <div class="card"><h3>Data &amp; machine learning</h3><ul class="chips"><li>Python</li><li>scikit-learn</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li><li>Jupyter Notebook</li></ul></div>
+        <div class="card"><h3>Languages</h3><ul class="chips"><li>English</li><li>Urdu</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECT -->
+  <section class="section" id="project">
+    <div class="wrap">
+      <p class="label">04 · Academic project</p>
+      <h2>Academic project</h2>
+      <article class="card card--wide reveal">
+        <p class="meta">Final-year project, BS Computer Science (2020–2024)</p>
+        <h3>AI-Based Heart Disease Classification for Symptom-Driven Diagnostics</h3>
+        <p>A team project that applied machine learning to early heart disease detection. Using a Kaggle dataset combining four clinical sources (1,190 records), we preprocessed the data with one-hot encoding, Min-Max scaling and IQR-based outlier removal, then compared six classifiers (Logistic Regression, KNN, Naive Bayes, SVM, Decision Tree and Random Forest) with and without Principal Component Analysis. Random Forest performed best, with a ROC AUC of 0.9616.</p>
+        <dl class="details">
+          <div><dt>My role</dt><dd>Contributed to the collection and preprocessing of the datasets used for heart disease classification. Also conducted research, reviewed relevant literature, and contributed to the technical documentation and preparation of the final-year project report.</dd></div>
+          <div><dt>Technologies</dt><dd>Python, scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook</dd></div>
+          <div><dt>Supervisor</dt><dd>Engr. M Talha Jahangir, MNS University of Engineering and Technology, Multan</dd></div>
+        </dl>
+      </article>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="wrap">
+      <p class="label">05 · Professional experience</p>
+      <h2>Professional experience</h2>
+      <div class="timeline reveal">
+        <article class="timeline__item">
+          <p class="meta">August 2024 – Present · Remote</p>
+          <h3>SMS Routing &amp; Sales Manager</h3>
+          <p class="org">Wingz Media Teleflag</p>
+          <ul class="list">
+            <li>Manage A2P SMS routing, NOC operations, traffic monitoring, route optimization and delivery performance across international messaging operations.</li>
+            <li>Conduct route testing, troubleshooting, CDR/MDR analysis and performance monitoring to maintain routing quality and service reliability.</li>
+            <li>Manage vendors and carriers, including onboarding, access provisioning, route coordination and operational follow-ups.</li>
+            <li>Negotiate SMS rates and commercial terms while supporting vendor relationships, traffic development and business growth.</li>
+            <li>Coordinate technical and commercial requirements across routing, vendors and business stakeholders.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERESTS -->
+  <section class="section" id="interests">
+    <div class="wrap">
+      <p class="label">06 · Academic interests</p>
+      <h2>Academic interests</h2>
+      <div class="grid grid--3 reveal">
+        <div class="card"><h3>Computer Networks</h3><p>How data is addressed, routed and delivered between systems.</p></div>
+        <div class="card"><h3>Distributed Systems</h3><p>Systems whose components run on separate machines and coordinate over a network.</p></div>
+        <div class="card"><h3>Telecommunications</h3><p>The transmission of voice, text and data across communication networks.</p></div>
+        <div class="card"><h3>Network Technologies</h3><p>The protocols and infrastructure that underpin modern connectivity.</p></div>
+        <div class="card"><h3>Information Technology</h3><p>The design, operation and management of computing and information systems.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section--contact" id="contact">
+    <div class="wrap contact">
+      <p class="label">07 · Contact</p>
+      <h2>Contact</h2>
+      <p>For professional enquiries and collaboration, please get in touch.</p>
+      <p><a class="btn btn--primary" href="https://mail.google.com/mail/?view=cm&fs=1&to=faheemakbar302%40gmail.com" target="_blank" rel="noopener">Email me</a>
+      <a class="btn btn--whatsapp" href="https://wa.me/923096510641" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+      <p class="links">
+        <a href="https://www.linkedin.com/in/faheemakbar302/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/fahem-dev" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">© <span id="year">2026</span> Muhammad Faheem Akbar</div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
